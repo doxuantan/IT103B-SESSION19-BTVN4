@@ -1,0 +1,49 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: white;
+    color: black;
+    transition: 0.4s;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #f2f2f2;
+}
+
+/* ICON */
+#theme-toggle {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    padding: 20px;
+    background: #eee;
+    border-radius: 8px;
+}
+
+/* ===== DARK MODE ===== */
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode header {
+    background: #1e1e1e;
+}
+
+.dark-mode .card {
+    background: #2c2c2c;
+}
